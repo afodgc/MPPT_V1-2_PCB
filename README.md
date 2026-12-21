@@ -8,6 +8,7 @@ This work is part of Afonso Coelho’s master thesis and the PIC2 course at Inst
 - [Firmware](https://github.com/afodgc/MPPT_V1.2_firmware)
 - [Configuration APP](https://github.com/afodgc/MPPT_app)
 - [Simulations](https://github.com/afodgc/Simulations_tese_mppt)
+- [PCB & Schematic](https://github.com/afodgc/MPPT_V1-2_PCB)
 - [Master thesis](https://github.com/afodgc/PIC2)
     - [PIC2 project](https://github.com/afodgc/TSB_MPPT_Thesis)
 
