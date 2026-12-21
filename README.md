@@ -11,7 +11,7 @@ This work is part of Afonso Coelho’s master thesis and the PIC2 course at Inst
 - [Master thesis](https://github.com/afodgc/PIC2)
     - [PIC2 project](https://github.com/afodgc/TSB_MPPT_Thesis)
 
-[!WARNING]
+> [!WARNING]
 This repository should be used with caution. I am not responsible for any problems arising from its use.
 
 ## PCB preview
