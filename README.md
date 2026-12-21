@@ -16,16 +16,16 @@ This work is part of Afonso Coelho’s master thesis and the PIC2 course at Inst
 
 ## PCB preview
 <p align="center">
-  <img src="./images/PCB_frontside.jpeg" alt="PCB_render" width="70%" />
+  <img src="./Images/PCB_frontside.jpeg" alt="PCB_render" width="70%" />
 </p>
 <p align="center">
-  <img src="./images/PCB_backside.jpeg" alt="PCB_render" width="70%" />
+  <img src="./Images/PCB_backside.jpeg" alt="PCB_render" width="70%" />
 </p>
 
 ## PCB goals and results
 
 <p align="center">
-  <img src="./images/Results.png" alt="PCB_render" width="70%" />
+  <img src="./Images/Results.png" alt="PCB_render" width="70%" />
 </p>
 
 ## License
